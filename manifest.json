@@ -1,0 +1,16 @@
+{
+  "name": "Yang Yuanyuan",
+  "short_name": "Yuanyuan",
+  "description": "A special digital gift for Yang Yuanyuan from Vince.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a20",
+  "theme_color": "#ffadd2",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

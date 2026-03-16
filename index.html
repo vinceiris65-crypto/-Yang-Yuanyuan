@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yang Yuanyuan | A Digital Gift</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icon.png">
+    <meta name="theme-color" content="#ffadd2">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@300;500;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="cursor-glow"></div>
+    <canvas id="universe-bg"></canvas>
+    <div id="cherry-blossoms"></div>
+
+    <main>
+        <section id="hero" class="active">
+            <div class="intro-overlay"></div>
+            <div class="content">
+                <h1 class="glitch" data-text="杨媛媛">杨媛媛</h1>
+                <p class="subtitle animate-fade-up">为你特别创造的一个小小数字世界。</p>
+                <p class="tagline animate-fade-up">来自巴基斯坦的 Vince。</p>
+                <div class="scroll-indicator">
+                    <span>探索</span>
+                    <div class="arrow"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="story">
+            <div class="story-container">
+                <p class="story-line">在数十亿人口的世界里...</p>
+                <p class="story-line">有时候，两个陌生人相遇了。</p>
+                <p class="story-line">有时候，他们会聊天。</p>
+                <p class="story-line">而且有时候...</p>
+                <p class="story-line">他们成为了朋友。</p>
+            </div>
+        </section>
+
+        <section id="invitation">
+            <div class="glass-card invitation-card animate-on-scroll">
+                <h2 class="sparkle">✨ 杨媛媛，你愿意成为我最好的朋友吗？ ✨</h2>
+                <div class="button-group">
+                    <button id="btn-yes" class="glow-btn">💖 愿意 — 永远的好朋友</button>
+                    <button id="btn-already" class="glow-btn">🌸 我们已经是好朋友了</button>
+                </div>
+                <div id="confirmation-msg" class="hidden"></div>
+            </div>
+        </section>
+
+        <section id="connection">
+            <div class="map-container glass-card animate-on-scroll">
+                <div class="countries">
+                    <div class="country">
+                        <span class="flag">🇨🇳</span>
+                        <span class="name">中国</span>
+                    </div>
+                    <div class="connection-line">
+                        <div class="arc"></div>
+                        <span class="globe">🌏</span>
+                    </div>
+                    <div class="country">
+                        <span class="flag">🇵🇰</span>
+                        <span class="name">巴基斯坦</span>
+                    </div>
+                </div>
+                <div class="connection-text">
+                    <p>不同的国家。</p>
+                    <p>不同的文化。</p>
+                    <p>但互联网将人们联系在一起。</p>
+                    <p>有时候... 它创造了友谊。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="message">
+            <div class="glass-card message-card animate-on-scroll">
+                <h3>来自 Vince 的一封信</h3>
+                <div class="message-content">
+                    <p>杨媛媛，你好：</p>
+                    <p>这个网站只是一个小小的创意礼物。</p>
+                    <p>与其发送一条普通的消息，我想创造一些独特的东西。</p>
+                    <p>所以我为你建立了这个小小的数字空间。</p>
+                    <p>我希望它能让你微笑。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="footer">
+            <div class="closing-container">
+                <p class="fade-in">有时候，互联网向人们介绍彼此。</p>
+                <p class="fade-in">有时候，它创造了友谊。</p>
+                <p class="fade-in">有时候，它创造了最好的朋友。</p>
+                <div class="sign-off">
+                    <p>致：杨媛媛 🇨🇳</p>
+                    <p>来自：Vince 🇵🇰</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <canvas id="confetti-canvas"></canvas>
+    
+    <script src="script.js"></script>
+</body>
+</html>
